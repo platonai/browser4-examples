@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$(cat <<''EOF''\nrefactor: Migrate tool executors to named parameter system\n\n- Replace positional arguments with named parameters across all tool executors\n- Add comprehensive parameter validation helpers in AbstractToolExecutor\n- Refactor AgentToolExecutor to use named args (action, instruction, problem)\n- Update BrowserToolExecutor with named tabId parameter for switchTab\n- Migrate FileSystemToolExecutor to named parameters (filename, content, external)\n- Update SystemToolExecutor with proper named parameter support\n- Fix WebDriverExToolExecutor target class reference to AbstractWebDriver\n- Refactor WebDriverToolExecutor with extensive named parameter support\n- Add comprehensive test suite for named parameter functionality\n\nThis change improves API clarity, parameter validation, and maintainability\nby enforcing explicit parameter names instead of relying on positional args.\n\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n\nCo-Authored-By: Claude <noreply@anthropic.com>\nEOF\n)\")",
+      "Bash(git commit:*)",
+      "Bash(git push)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
